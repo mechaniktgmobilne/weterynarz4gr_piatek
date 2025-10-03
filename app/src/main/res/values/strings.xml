@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Weterynarzkl4gr_piatek</string>
+    <string-array name="zwierzeta_string">
+        <item>kot</item>
+        <item>pies</item>
+        <item>swinka morska</item>
+    </string-array>
+</resources>
